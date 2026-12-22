@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>NEON STICK</title>
+  <link rel="stylesheet" href="/game/game.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/vendor/three/three.module.js",
+      "three/addons/": "/vendor/three/addons/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+
+  <div id="hud">
+    <div class="brand">
+      <span class="logo">NEON STICK</span>
+      <span class="sub">RUST × THREE.JS</span>
+    </div>
+    <div class="stats">
+      <div><em>SKOR</em><strong id="score">0</strong></div>
+      <div><em>WAVE</em><strong id="wave">0</strong></div>
+      <div><em>COMBO</em><strong id="combo">x1</strong></div>
+      <div><em>BEST</em><strong id="best">0</strong></div>
+    </div>
+    <div class="bars">
+      <label>HP <i id="hpFill"></i></label>
+      <label>BOOST <i id="boostFill"></i></label>
+    </div>
+    <div class="pills">
+      <span id="stickPill" class="pill off">STICK OFF</span>
+      <span id="buffPill" class="pill hidden"></span>
+    </div>
+  </div>
+
+  <div id="banner" class="hidden"></div>
+
+  <div id="overlay">
+    <div class="card">
+      <p class="kicker">REMOTE STICK PACKAGE</p>
+      <h1>NEON STICK</h1>
+      <p class="lead">Arena hover twin-stick. Laptop jadi layar, HP jadi stik analog.</p>
+      <div class="pair">
+        <img id="qr" alt="QR Remote Stick" />
+        <div>
+          <p>Buka di HP, Wi-Fi yang sama:</p>
+          <a id="stickUrl" href="#" target="_blank" rel="noreferrer">...</a>
+          <ol>
+            <li>Stick kiri: gerak</li>
+            <li>Stick kanan: bidik + tembak</li>
+            <li>BOOST tahan, DASH sekali, START untuk mulai</li>
+          </ol>
+          <p class="hint">Tanpa HP tetap bisa: WASD gerak, mouse bidik, klik tembak, Shift boost, Space dash, Enter mulai.</p>
+        </div>
+      </div>
+      <button id="playBtn">MAIN DI LAPTOP</button>
+    </div>
+  </div>
+
+  <script type="module" src="/game/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>NEON STICK Remote</title>
+  <link rel="stylesheet" href="/stick-app/stick.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <strong>NEON STICK</strong>
+      <span id="status">menghubungkan...</span>
+    </div>
+    <div class="mini">
+      <span id="hp">HP --</span>
+      <span id="score">SKOR 0</span>
+      <span id="wave">WAVE 0</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="pad" id="leftPad">
+      <div class="base"><div class="knob" id="leftKnob"></div></div>
+      <em>GERAK</em>
+    </div>
+
+    <div class="center">
+      <button id="startBtn">START</button>
+      <button id="dashBtn">DASH</button>
+      <button id="boostBtn">BOOST</button>
+      <p>Putar HP ke landscape. Stick kanan bidik, tahan untuk tembak.</p>
+    </div>
+
+    <div class="pad" id="rightPad">
+      <div class="base"><div class="knob" id="rightKnob"></div></div>
+      <em>BIDIK</em>
+    </div>
+  </main>
+
+  <script src="/stick-app/stick.js"></script>
+</body>
+</html>
